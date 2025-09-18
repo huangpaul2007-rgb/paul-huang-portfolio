@@ -1,0 +1,168 @@
+# GitHub Pages 部署教學
+
+## 準備工作
+
+### 步驟1：註冊GitHub帳號
+1. 前往 [GitHub官網](https://github.com)
+2. 點擊右上角「Sign up」註冊新帳號
+3. 填寫用戶名、Email和密碼
+4. 完成Email驗證
+
+### 步驟2：創建新的Repository（儲存庫）
+1. 登入GitHub後，點擊右上角「+」號
+2. 選擇「New repository」
+3. 在Repository name輸入：`你的用戶名.github.io`
+   - 例如：如果你的GitHub用戶名是`paulhuang`，就輸入`paulhuang.github.io`
+4. 確保設定為「Public」
+5. 勾選「Add a README file」
+6. 點擊「Create repository」
+
+## 上傳網站檔案
+
+### 方法一：直接在網頁上傳（推薦新手）
+
+#### 步驟1：上傳HTML檔案
+1. 在你剛創建的repository頁面，點擊「uploading an existing file」
+2. 將我提供的HTML程式碼複製到記事本，儲存為`index.html`
+3. 將`index.html`檔案拖拽到GitHub頁面上傳區域
+4. 在最下方「Commit changes」區域：
+   - Title輸入：`Add personal portfolio website`
+   - 點擊「Commit changes」
+
+#### 步驟2：個人化設定
+回到剛才的HTML程式碼，請修改以下內容：
+
+1. **個人資訊部分**：
+   ```html
+   <h1>Paul Huang</h1> <!-- 改成您的姓名 -->
+   <div class="title">專業職稱 | Professional Title</div> <!-- 改成您的職稱 -->
+   ```
+
+2. **自我介紹**：
+   ```html
+   <div class="intro">
+       這裡放您的自我介紹文字... <!-- 改成您的介紹 -->
+   </div>
+   ```
+
+3. **專業技能**：
+   - 修改技能名稱和百分比
+   - 調整技能圖示（可參考 [Font Awesome](https://fontawesome.com/icons) 圖示）
+
+4. **作品集**：
+   - 更新專案標題和描述
+   - 如有實際專案連結，可加入`<a>`標籤
+
+5. **聯絡方式**：
+   ```html
+   <a href="https://www.linkedin.com/in/paul-huang-9754a566" <!-- 改成您的LinkedIn -->
+   <a href="mailto:your.email@example.com" <!-- 改成您的Email -->
+   <a href="https://www.instagram.com/yourusername" <!-- 改成您的IG -->
+   ```
+
+#### 步驟3：更新檔案
+1. 修改完成後，點擊repository中的`index.html`
+2. 點擊右上角的鉛筆圖示「Edit this file」
+3. 貼上修改後的程式碼
+4. 滾動到最下方，在「Commit changes」輸入：`Update personal information`
+5. 點擊「Commit changes」
+
+### 方法二：上傳個人照片
+
+#### 如果您有個人照片：
+1. 在repository主頁點擊「Add file」→「Upload files」
+2. 上傳您的照片（建議命名為`profile.jpg`或`profile.png`）
+3. 修改HTML程式碼中的照片部分：
+   ```html
+   <!-- 將這個部分： -->
+   <div class="profile-img">
+       請上傳您的照片
+   </div>
+   
+   <!-- 改成： -->
+   <img src="profile.jpg" alt="Paul Huang" class="profile-img">
+   ```
+
+## 啟用GitHub Pages
+
+### 步驟1：設定Pages
+1. 在你的repository頁面，點擊上方的「Settings」標籤
+2. 在左側選單找到「Pages」
+3. 在「Source」部分選擇「Deploy from a branch」
+4. 在「Branch」選擇「main」
+5. 點擊「Save」
+
+### 步驟2：等待部署
+1. GitHub會自動部署你的網站
+2. 大約等待5-10分鐘
+3. 網站網址會是：`https://你的用戶名.github.io`
+
+## 驗證網站
+
+### 檢查網站是否正常運作
+1. 開啟瀏覽器
+2. 輸入：`https://你的用戶名.github.io`
+3. 確認網站正常顯示
+4. 測試手機版本響應式設計
+
+## 後續維護
+
+### 如何更新網站內容
+1. 進入你的repository
+2. 點擊要修改的檔案（如`index.html`）
+3. 點擊鉛筆圖示編輯
+4. 修改完成後提交變更
+5. 等待2-3分鐘，網站就會自動更新
+
+### 添加新功能
+- 如需添加新頁面，創建新的HTML檔案
+- 如需添加樣式，可以創建獨立的CSS檔案
+- 如需添加互動功能，可以創建JS檔案
+
+## 常見問題排解
+
+### 問題1：網站顯示404錯誤
+- **解決方法**：確認檔案名稱是`index.html`（小寫）
+- 確認repository名稱格式正確
+
+### 問題2：圖片無法顯示
+- **解決方法**：確認圖片檔案已上傳到repository
+- 檢查HTML中的圖片路徑是否正確
+
+### 問題3：更新後網站沒有變化
+- **解決方法**：清除瀏覽器快取
+- 等待5-10分鐘讓GitHub更新
+
+### 問題4：手機版顯示異常
+- **解決方法**：檢查viewport meta標籤
+- 測試不同裝置的顯示效果
+
+## 額外建議
+
+### 網站優化
+1. **SEO優化**：
+   - 添加meta description
+   - 使用semantic HTML標籤
+   - 優化圖片alt屬性
+
+2. **效能優化**：
+   - 壓縮圖片大小
+   - 優化CSS和JS程式碼
+
+3. **內容更新**：
+   - 定期更新作品集
+   - 保持聯絡資訊正確
+   - 添加新的專業技能
+
+### 進階功能
+- 可以考慮添加Google Analytics追蹤
+- 整合表單功能收集聯絡資訊
+- 添加部落格功能分享專業見解
+
+---
+
+**重要提醒**：
+- 確保所有個人資訊都是正確的
+- 定期備份你的程式碼
+- 保持GitHub repository為public狀態
+- 如遇到問題，可以參考GitHub官方文檔或尋求協助
